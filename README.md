@@ -1,8 +1,8 @@
 # Turkey Run — Thanksgiving Breakout
 
-[![make.fun](https://make.fun/badge/competition/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01)
-[![make.fun](https://make.fun/badge/entrant/huttey.svg)](https://make.fun/bounty/turkey-run-game-01)
-[![make.fun](https://make.fun/badge/entry/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/huttey/turkey-run-game-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/huttey/turkey-run-game-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 A turkey escape game for the [make.fun bounty](https://make.fun/bounty/turkey-run-game-01): run 1000 m from the farmyard to the woods before Thanksgiving dinner, chased by the farmer, dodging the oven and the carving knife.
 
